@@ -9,7 +9,7 @@ Generate structured man pages using
 
 ---
 
-This crate was originally in https://github.com/rust-cli/man, but as there no maintenance for
+This crate was originally in <https://github.com/rust-cli/man>, but as there no maintenance for
 a long time, it was forked and is now maintained here.
 
 ## Usage
