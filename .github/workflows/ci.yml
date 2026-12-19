@@ -87,12 +87,12 @@ jobs:
         uses: moonrepo/setup-rust@abb2d32350334249b178c401e5ec5836e0cd88d3 # v1.3.0
         with:
           channel: ${{ matrix.rust }}
-          bins: cargo-nextest,just
+          bins: just
       - name: Build
         run: just build
       - name: Run tests
         run: |
-          just test-fast
+          just test
   docs:
     name: Documentation
     runs-on: ubuntu-latest
