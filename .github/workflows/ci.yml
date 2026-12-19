@@ -88,11 +88,12 @@ jobs:
         with:
           channel: ${{ matrix.rust }}
           bins: just
+      - run: curl -LsSf https://get.nexte.st/install.sh | sh
       - name: Build
         run: just build
       - name: Run tests
         run: |
-          just test
+          just test-fast
   docs:
     name: Documentation
     runs-on: ubuntu-latest
